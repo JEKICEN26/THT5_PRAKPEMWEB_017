@@ -1,0 +1,51 @@
+#mission-control{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    gap: 20px;
+}
+
+.asset-card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 15px;
+    border: 2px solid #555;
+    border-radius: 5px;
+    position: relative;
+}
+
+.asset-card:hover{
+    border: 2px solid #FF00FF;
+}
+
+#priority-alpha:hover{
+    border: 2px solid #FF00FF;
+}
+
+.asset-status{
+    margin-top: auto;
+}
+
+.asset-card::after{
+    content: "Buka Arsip Proyek";
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    color: black;
+}
+
+.asset-card:hover::after{
+    background-color: #FF00FF;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 1;
+    transition: 0.5s;
+}
+
+#priority-alpha{
+    border: 2px solid #00FFFF;
+}
